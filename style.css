@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+    transition: 0.3s;
+}
+
+header {
+    background: #0077ff;
+    color: white;
+    padding: 15px 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#themeBtn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero img {
+    width: 180px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 5px solid #0077ff;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+.hero p {
+    color: gray;
+    margin-top: 10px;
+}
+
+.about,
+.skills,
+.contact {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.about h2,
+.skills h2,
+.contact h2 {
+    margin-bottom: 15px;
+    color: #0077ff;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0077ff;
+    color: white;
+    margin-top: 30px;
+}
+
+/* Dark Mode */
+.dark {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark .card {
+    background: #333;
+    color: white;
+}
+
+.dark header,
+.dark footer {
+    background: #111;
+}
